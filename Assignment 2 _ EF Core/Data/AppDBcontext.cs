@@ -23,7 +23,6 @@ namespace Assignment_2___EF_Core.Data
             Assembly.GetExecutingAssembly());
         }
 
-        
         public DbSet<Organizer> Organizers { get; set; }
         public DbSet<Event> Events { get; set; }
         public DbSet<Attendes> Attendes { get; set; }
